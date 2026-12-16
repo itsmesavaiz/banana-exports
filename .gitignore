@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Client data - never commit (farmer names and phones)
+data/
+*.zip
+*.csv
+*.parquet
+*.duckdb 
