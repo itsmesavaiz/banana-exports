@@ -11,3 +11,6 @@ dashboard:
 
 test:
 	python -m pytest -q
+
+label:
+	python -m pipeline.label_rows
