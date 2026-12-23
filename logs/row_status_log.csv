@@ -1,0 +1,13 @@
+source_file,rows_in_file,loaded,loaded_with_correction,set_aside,difference
+TVBG_register_2025_12.csv,347,4,336,7,0
+TVBG_register_2026_01.csv,383,6,373,4,0
+TVBG_register_2026_02.csv,328,7,313,8,0
+TVBG_register_2026_03.csv,263,2,256,5,0
+TVBG_register_2026_04.csv,238,4,226,8,0
+TVBG_register_2026_05.csv,231,2,222,7,0
+TVBG_register_2026_06.csv,206,3,198,5,0
+TVBG_register_2026_07.csv,278,9,265,4,0
+TVBG_register_2026_08.csv,317,4,305,8,0
+TVBG_register_2026_09.csv,353,8,337,8,0
+TVBG_register_2026_10.csv,370,5,360,5,0
+TVBG_register_2026_11.csv,377,4,366,7,0

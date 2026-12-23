@@ -2,12 +2,13 @@
 
 Owner: Savaiz Wajid
 
-What i do:
+What i does:
 1. Finds the 12 CSV files in data/raw/
 2. Takes a checksum (SHA-256) of each file BEFORE loading
 3. Counts the data rows in each file (header not counted)
 4. Reads every row as text, exactly as received (no values changed)
-5. Removes farmer names and phone numbers (BRD Annexure A.4)
+5. Marks test rows (party named test entry, TEST or Demo) in is_test_party,
+   then removes farmer names and phone numbers (BRD Annexure A.4)
 6. Saves all rows to data/clean/raw_transactions.parquet, with the
    file name and line number of every row
 7. Takes the checksum again AFTER loading, to prove the files were not changed
@@ -25,6 +26,7 @@ OUT_DIR = Path("data/clean")
 LOG_DIR = Path("logs")
 EXPECTED_FILES = 12
 PERSONAL_COLUMNS = ["PARTY_NAME", "MOBILE"]
+TEST_PARTY_NAMES = ["test entry", "test", "demo"]
 
 
 def file_checksum(path: Path) -> str:
@@ -69,6 +71,10 @@ def run(raw_dir: Path = RAW_DIR, out_dir: Path = OUT_DIR, log_dir: Path = LOG_DI
         })
 
     raw = pl.concat(frames, how="vertical")
+    raw = raw.with_columns(
+        pl.col("PARTY_NAME").fill_null("").str.strip_chars().str.to_lowercase()
+        .is_in(TEST_PARTY_NAMES).alias("is_test_party")
+    )
     raw = raw.drop([c for c in PERSONAL_COLUMNS if c in raw.columns])
 
     out_dir.mkdir(parents=True, exist_ok=True)

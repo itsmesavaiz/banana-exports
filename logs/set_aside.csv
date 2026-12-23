@@ -1,0 +1,77 @@
+source_file,source_line,TXN_NO,reason_code,reason
+TVBG_register_2025_12.csv,42,TV10158,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2025_12.csv,69,TV10219,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2025_12.csv,162,TV10040,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2025_12.csv,174,TV10210,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2025_12.csv,232,TV10099,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2025_12.csv,243,TV10019,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2025_12.csv,295,TV10079,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_01.csv,11,TV10375,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_01.csv,115,TV10391,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_01.csv,141,TV10408,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_01.csv,344,TV10566,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_02.csv,79,TV10908,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_02.csv,164,TV10833,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_02.csv,170,TV10849,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_02.csv,199,TV10798,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_02.csv,269,TV10815,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_02.csv,278,TV10958,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_02.csv,289,TV10981,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_02.csv,309,TV10900,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_03.csv,160,TV11161,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_03.csv,190,TV11201,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_03.csv,204,TV11225,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_03.csv,227,TV11089,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_03.csv,230,TV11268,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_04.csv,64,TV11335,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_04.csv,107,TV11389,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_04.csv,127,TV11455,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_04.csv,174,TV11353,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_04.csv,193,TV11412,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_04.csv,202,TV11480,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_04.csv,223,TV11375,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_04.csv,232,TV11514,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_05.csv,15,TV11640,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_05.csv,55,TV11558,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_05.csv,93,TV11569,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_05.csv,107,TV11624,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_05.csv,125,TV11641,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_05.csv,221,TV11740,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_05.csv,231,TV11653,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_06.csv,11,TV11933,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_06.csv,29,TV11868,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_06.csv,46,TV11833,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_06.csv,47,TV11868,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_06.csv,197,TV11826,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_07.csv,185,TV12143,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_07.csv,195,TV12164,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_07.csv,266,TV12164,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_07.csv,276,TV12108,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_08.csv,61,TV12362,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_08.csv,142,TV12255,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_08.csv,185,TV12307,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_08.csv,190,TV12322,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_08.csv,221,TV12275,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_08.csv,234,TV12244,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_08.csv,285,TV12233,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_08.csv,290,TV12264,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_09.csv,61,TV12693,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_09.csv,182,TV12559,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_09.csv,211,TV12704,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_09.csv,218,TV12714,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_09.csv,240,TV12632,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_09.csv,293,TV12671,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_09.csv,317,TV12623,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_09.csv,328,TV12866,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_10.csv,107,TV12919,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_10.csv,162,TV13030,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_10.csv,257,TV13149,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_10.csv,275,TV13003,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_10.csv,310,TV13008,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_11.csv,10,TV13279,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_11.csv,65,TV13553,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_11.csv,143,TV13505,TEST_ROW,"Party is named test entry, TEST or Demo"
+TVBG_register_2026_11.csv,204,TV13253,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_11.csv,296,TV13247,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_11.csv,303,TV13514,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
+TVBG_register_2026_11.csv,327,TV13596,DUP_EXACT,Exact copy of an earlier row; the first copy is kept
