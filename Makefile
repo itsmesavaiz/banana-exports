@@ -14,3 +14,6 @@ test:
 
 label:
 	python -m pipeline.label_rows
+
+build:
+	python -m pipeline.build
