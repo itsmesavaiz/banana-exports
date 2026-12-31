@@ -5,7 +5,8 @@ from pathlib import Path
 import polars as pl
 
 ROOT = Path(__file__).resolve().parents[1]
-MEASURES = ["payment_delay_days", "price_gap_per_qtl"]
+MEASURES = ["payment_delay_days", "price_gap_per_qtl", "avg_sale_price_per_qtl", "margin_per_qtl",
+            "rejection_rate", "volume_bought_qtl", "damaged_qtl", "export_advantage_per_qtl"]
 
 
 def test_each_measure_defined_once():

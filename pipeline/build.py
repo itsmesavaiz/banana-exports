@@ -29,7 +29,9 @@ def run(db_path: Path = DB_PATH, sql_dirs=SQL_DIRS) -> dict:
     counts = {
         name: con.execute(f"SELECT COUNT(*) FROM {name}").fetchone()[0]
         for name in ["clean_transactions", "set_aside", "dim_member", "dim_buyer",
-                     "dim_calendar", "fact_market_price", "m_payment_delay", "m_price_gap"]
+                     "dim_calendar", "fact_market_price", "transactions_enriched",
+                     "m_payment_delay", "m_price_gap", "m_sale_price", "m_margin",
+                     "m_rejection", "m_volume", "m_damage", "m_export_vs_local"]
     }
     labelled = con.execute(
         "SELECT COUNT(*) FROM read_parquet('data/clean/labelled_transactions.parquet')"
